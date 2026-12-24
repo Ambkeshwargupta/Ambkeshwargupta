@@ -1,95 +1,105 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="560" viewBox="0 0 1440 560" role="img" aria-labelledby="t d">
-<title id="t">AG Engineering Lab — Ambkeshwar Gupta</title>
-<desc id="d">A custom engineering identity with a central AG processor connected to artificial intelligence, data science, software engineering and automation modules.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="560" viewBox="0 0 1440 560" role="img" aria-labelledby="title desc">
+<title id="title">AG Engineering Lab — Ambkeshwar Gupta</title>
+<desc id="desc">A high-energy cyber engineering command interface for Ambkeshwar Gupta, with terminal windows, matrix code, neon circuit routes and a geometric AG processor at the centre of four software disciplines.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050914"/><stop offset=".58" stop-color="#0A1427"/><stop offset="1" stop-color="#102747"/></linearGradient>
-  <radialGradient id="atmo"><stop stop-color="#1D69B8" stop-opacity=".34"/><stop offset=".6" stop-color="#153B75" stop-opacity=".15"/><stop offset="1" stop-color="#061020" stop-opacity="0"/></radialGradient>
-  <radialGradient id="coreglow"><stop stop-color="#55E6DD" stop-opacity=".3"/><stop offset=".55" stop-color="#3978FF" stop-opacity=".12"/><stop offset="1" stop-color="#3978FF" stop-opacity="0"/></radialGradient>
-  <linearGradient id="title" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#F7FAFF"/><stop offset=".75" stop-color="#DCEBFF"/><stop offset="1" stop-color="#9DBEFF"/></linearGradient>
-  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#B5FFF4"/><stop offset=".55" stop-color="#55E6DD"/><stop offset="1" stop-color="#3978FF"/></linearGradient>
-  <linearGradient id="chipface" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#18385C"/><stop offset=".52" stop-color="#0D203B"/><stop offset="1" stop-color="#091426"/></linearGradient>
-  <linearGradient id="mod" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#162A45"/><stop offset="1" stop-color="#0B1628"/></linearGradient>
-  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#A7C8F5" stroke-opacity=".055"/></pattern>
-  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
-  <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="5"/></filter>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#030609"/><stop offset=".48" stop-color="#07101A"/><stop offset="1" stop-color="#101328"/></linearGradient>
+  <radialGradient id="greenFog"><stop stop-color="#8DFF37" stop-opacity=".24"/><stop offset="1" stop-color="#8DFF37" stop-opacity="0"/></radialGradient>
+  <radialGradient id="cyanFog"><stop stop-color="#28E7DB" stop-opacity=".21"/><stop offset="1" stop-color="#28E7DB" stop-opacity="0"/></radialGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#132A2B" stop-opacity=".95"/><stop offset="1" stop-color="#0B1321" stop-opacity=".96"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#A5FF6D" stroke-opacity=".065" stroke-width="1"/></pattern>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#B7FFE3" stroke-opacity=".06"/></pattern>
+  <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="16"/></filter>
+  <filter id="glowSmall" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="5"/></filter>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="12"/><feOffset dy="10"/><feComponentTransfer><feFuncA type="linear" slope=".5"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="screenClip"><rect x="720" y="42" width="670" height="465" rx="18"/></clipPath>
 </defs>
-<rect width="1440" height="560" rx="20" fill="url(#bg)"/>
-<rect width="1440" height="560" rx="20" fill="url(#grid)"/>
-<ellipse cx="1092" cy="280" rx="410" ry="320" fill="url(#atmo)"/>
-<ellipse cx="1085" cy="280" rx="180" ry="180" fill="url(#coreglow)" filter="url(#glow)"/>
-<path d="M0 526H1440" stroke="#A6C9F2" stroke-opacity=".15"/>
-<!-- Instrument ticks -->
-<g stroke="#91B4D8" stroke-opacity=".16">
-  <path d="M786 53v16M802 53v9M818 53v16M834 53v9M850 53v16M866 53v9M882 53v16M898 53v9M914 53v16M930 53v9M946 53v16M962 53v9M978 53v16M994 53v9M1010 53v16M1026 53v9M1042 53v16M1058 53v9M1074 53v16M1090 53v9M1106 53v16M1122 53v9M1138 53v16M1154 53v9M1170 53v16M1186 53v9M1202 53v16M1218 53v9M1234 53v16M1250 53v9M1266 53v16M1282 53v9M1298 53v16M1314 53v9M1330 53v16M1346 53v9M1362 53v16"/>
-  <path d="M780 72H1378"/>
+<rect width="1440" height="560" rx="18" fill="url(#bg)"/>
+<rect width="1440" height="560" rx="18" fill="url(#grid)"/>
+<rect width="1440" height="560" rx="18" fill="url(#scan)"/>
+<ellipse cx="1080" cy="260" rx="480" ry="360" fill="url(#greenFog)"/>
+<ellipse cx="1190" cy="280" rx="350" ry="310" fill="url(#cyanFog)"/>
+<path d="M0 22H1440M0 538H1440" stroke="#70FF57" stroke-opacity=".22"/>
+<path d="M24 24h42m-42 0v42m1392-42h-42m42 0v42M24 536h42m-42 0v-42m1392 42h-42m42 0v-42" stroke="#8DFF37" stroke-width="2" stroke-opacity=".7" fill="none"/>
+<g>
+  <rect x="58" y="54" width="7" height="7" rx="1" fill="#8DFF37"><animate attributeName="opacity" values="1;.25;1" dur="1.2s" repeatCount="indefinite"/></rect>
+  <text x="80" y="63" fill="#B9FF78" font-family="monospace" font-size="13" font-weight="700" letter-spacing="2.5">AG // ENGINEERING LAB</text>
+  <text x="573" y="63" fill="#718A90" font-family="monospace" font-size="10" letter-spacing="1.8" text-anchor="end">SESSION_001 / INDIA</text>
+  <path d="M58 82H625" stroke="#38534A" stroke-width="1"/><path d="M58 82H178" stroke="#8DFF37" stroke-width="2.5"/>
+  <text x="54" y="190" fill="#F2F7F3" font-family="Arial,Helvetica,sans-serif" font-size="70" font-weight="900" letter-spacing="-4">AMBKESHWAR</text>
+  <text x="55" y="267" fill="#F2F7F3" font-family="Arial,Helvetica,sans-serif" font-size="82" font-weight="900" letter-spacing="-4.5">GUPTA<tspan fill="#8DFF37">.</tspan></text>
+  <clipPath id="nameSliceA"><rect x="56" y="151" width="485" height="6"/></clipPath>
+  <clipPath id="nameSliceB"><rect x="58" y="232" width="290" height="5"/></clipPath>
+  <text x="64" y="190" fill="#FF4CD8" opacity=".8" clip-path="url(#nameSliceA)" font-family="Arial,Helvetica,sans-serif" font-size="70" font-weight="900" letter-spacing="-4">AMBKESHWAR</text>
+  <text x="51" y="267" fill="#27E7DB" opacity=".8" clip-path="url(#nameSliceB)" font-family="Arial,Helvetica,sans-serif" font-size="82" font-weight="900" letter-spacing="-4.5">GUPTA.</text>
+  <path d="M56 153h38m8 0h14M58 234h22m7 0h9" stroke="#8DFF37" stroke-width="2" opacity=".9"/>
+  <rect x="60" y="292" width="11" height="11" fill="#8DFF37"/>
+  <text x="84" y="302" fill="#E5F4E9" font-family="monospace" font-size="15" font-weight="700" letter-spacing="1.2">B.TECH STUDENT</text>
+  <text x="60" y="329" fill="#90B5A3" font-family="monospace" font-size="12" font-weight="700" letter-spacing="1.35">ARTIFICIAL INTELLIGENCE &amp; DATA SCIENCE</text>
+  <text x="60" y="385" fill="#FFFFFF" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="800" letter-spacing="-.6">THINK. CODE. <tspan fill="#8DFF37">REBUILD.</tspan></text>
+  <text x="61" y="410" fill="#89A39B" font-family="monospace" font-size="11" letter-spacing="1.2">LEARN FAST / EXPERIMENT OFTEN / SHIP USEFUL</text>
 </g>
-<g fill="#B8E7F3" opacity=".65">
-  <circle cx="820" cy="116" r="1.5"/><circle cx="1360" cy="126" r="1.5"/><circle cx="1334" cy="460" r="1.5"/><circle cx="822" cy="461" r="1.5"/>
-  <circle cx="720" cy="238" r="1.2"/><circle cx="1390" cy="288" r="1.2"/><circle cx="740" cy="380" r="1.2"/>
+<g filter="url(#shadow)">
+  <rect x="58" y="438" width="568" height="80" rx="9" fill="#07110F" stroke="#355A43" stroke-width="1.2"/>
+  <path d="M58 461H626" stroke="#294438"/>
+  <circle cx="76" cy="450" r="3" fill="#FF5D5D"/><circle cx="88" cy="450" r="3" fill="#FFC15C"/><circle cx="100" cy="450" r="3" fill="#8DFF37"/>
+  <text x="119" y="454" fill="#789D83" font-family="monospace" font-size="9" letter-spacing="1.2">AG_TERMINAL / zsh — 80×24</text>
+  <text x="74" y="482" fill="#8DFF37" font-family="monospace" font-size="12">ambkeshwar@ag-lab <tspan fill="#D7E9D8">~ %</tspan></text>
+  <text x="278" y="482" fill="#EAF6EE" font-family="monospace" font-size="12">./build-ideas.sh --ship</text>
+  <text x="74" y="503" fill="#6DBB83" font-family="monospace" font-size="11">[ learning ]  [ building ]  [ iterating ]</text>
+  <rect x="437" y="491" width="8" height="15" fill="#8DFF37"><animate attributeName="opacity" values="1;0;1" dur=".85s" repeatCount="indefinite"/></rect>
+  <text x="604" y="503" fill="#627B70" font-family="monospace" font-size="9" text-anchor="end">SATI / VIDISHA</text>
 </g>
-<!-- Left editorial block -->
-<rect x="76" y="82" width="8" height="8" rx="4" fill="#55E6DD"/>
-<text x="98" y="91" fill="#A5B9D6" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" letter-spacing="2.5">AG  //  ENGINEERING LAB</text>
-<text x="76" y="196" fill="url(#title)" font-family="Arial,Helvetica,sans-serif" font-size="69" font-weight="800" letter-spacing="-3">AMBKESHWAR</text>
-<text x="76" y="274" fill="url(#title)" font-family="Arial,Helvetica,sans-serif" font-size="76" font-weight="800" letter-spacing="-3.5">GUPTA</text>
-<rect x="80" y="310" width="82" height="4" rx="2" fill="#55E6DD"/>
-<rect x="169" y="310" width="38" height="4" rx="2" fill="#3978FF"/>
-<text x="76" y="359" fill="#D7E4F7" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" letter-spacing=".6">B.TECH STUDENT</text>
-<text x="76" y="387" fill="#9DB3D1" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" letter-spacing="1.4">ARTIFICIAL INTELLIGENCE &amp; DATA SCIENCE</text>
-<text x="76" y="439" fill="#F3F7FF" font-family="Arial,Helvetica,sans-serif" font-size="22">Learn deeply. Build deliberately.</text>
-<text x="76" y="468" fill="#55E6DD" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700">Ship useful technology.</text>
-<text x="78" y="510" fill="#829AB9" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="1.6">SATI  /  VIDISHA  /  INDIA</text>
-<path d="M350 506H650" stroke="#8CA9CB" stroke-opacity=".18"/>
-<text x="666" y="510" fill="#7F98B8" font-family="Arial,Helvetica,sans-serif" font-size="10" letter-spacing="1.6">STUDENT ENGINEER · ALWAYS IN PROGRESS</text>
-<!-- Right engineering ecosystem -->
+<g>
+  <rect x="704" y="42" width="686" height="476" rx="18" fill="#060C13" stroke="#3A6050" stroke-width="1.2"/>
+  <rect x="704" y="42" width="686" height="36" rx="18" fill="#101B21"/>
+  <path d="M704 78H1390" stroke="#42624F"/>
+  <circle cx="726" cy="60" r="4" fill="#FF5E72"/><circle cx="740" cy="60" r="4" fill="#F6C85C"/><circle cx="754" cy="60" r="4" fill="#8DFF37"/>
+  <text x="775" y="64" fill="#9FBAA8" font-family="monospace" font-size="10" letter-spacing="1.5">ROOT // AG_CORE // COMMAND_NODE</text>
+  <text x="1367" y="64" fill="#8DFF37" font-family="monospace" font-size="9" text-anchor="end">● ONLINE</text>
+</g>
+<g clip-path="url(#screenClip)" font-family="monospace" font-size="10" opacity=".28">
+  <g fill="#7BFF67">
+    <text x="738" y="112">0101<tspan x="738" dy="15">1010</tspan><tspan x="738" dy="15">0011</tspan><tspan x="738" dy="15">1100</tspan><tspan x="738" dy="15">0110</tspan><animate attributeName="y" values="112;206;112" dur="13s" repeatCount="indefinite"/></text>
+    <text x="1360" y="106">1100<tspan x="1360" dy="15">0011</tspan><tspan x="1360" dy="15">1110</tspan><tspan x="1360" dy="15">0101</tspan><tspan x="1360" dy="15">1001</tspan><animate attributeName="y" values="106;202;106" dur="11s" repeatCount="indefinite"/></text>
+    <text x="1285" y="465">0x41<tspan x="1285" dy="15">0x47</tspan><tspan x="1285" dy="15">0x01</tspan><animate attributeName="y" values="465;360;465" dur="9s" repeatCount="indefinite"/></text>
+  </g>
+  <g fill="#35E7DB" opacity=".7"><text x="805" y="342">101101</text><text x="1304" y="262">001110</text><text x="780" y="289">0xAG</text></g>
+</g>
+<g filter="url(#shadow)">
+  <ellipse cx="1050" cy="275" rx="210" ry="177" fill="url(#greenFog)" filter="url(#glow)"/>
+  <path d="M1050 112L1179 187V337L1050 412L921 337V187Z" fill="#050B11" stroke="#8DFF37" stroke-width="2" stroke-opacity=".78"/>
+  <path d="M1050 132L1160 195V322L1050 386L940 322V195Z" fill="url(#glass)" stroke="#42D9BA" stroke-width="1.5"/>
+  <path d="M1050 132L1160 195L1050 248L940 195Z" fill="#173E38" stroke="#82FF64" stroke-opacity=".8"/>
+  <path d="M940 195L1050 248V386L940 322Z" fill="#0C2829" stroke="#40D7C6" stroke-opacity=".66"/>
+  <path d="M1160 195L1050 248V386L1160 322Z" fill="#10233A" stroke="#6F8FFF" stroke-opacity=".72"/>
+  <path d="M1050 132V248M1050 248V386M940 195L1160 322M1160 195L940 322" fill="none" stroke="#C8FFE0" stroke-opacity=".28"/>
+  <path d="M1000 220L1050 193L1100 220V285L1050 314L1000 285Z" fill="#06110F" stroke="#9BFF62" stroke-width="1.5"/>
+  <text x="1050" y="270" fill="#F4FFF1" font-family="Arial" font-size="43" font-weight="900" text-anchor="middle" letter-spacing="-2">AG</text>
+  <text x="1050" y="292" fill="#8DFF37" font-family="monospace" font-size="9" font-weight="700" text-anchor="middle" letter-spacing="2">CORE_0x01</text>
+  <path d="M1050 112v-23m0 346v-23M921 187l-20-12m278 174 20 12m-278 0-20 12m278-186 20-12" stroke="#8DFF37" stroke-width="3" stroke-linecap="round"/>
+</g>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M1084 280L920 158H853M1084 280L1248 158H1326M1084 280L920 409H853M1084 280L1248 409H1326" stroke="#55E6DD" stroke-opacity=".4" stroke-width="1.7"/>
-  <path d="M1084 280L920 158H853M1084 280L1248 158H1326M1084 280L920 409H853M1084 280L1248 409H1326" stroke="#3978FF" stroke-opacity=".3" stroke-width="7" filter="url(#soft)"/>
-  <circle cx="920" cy="158" r="4" fill="#55E6DD" stroke="none"/><circle cx="1248" cy="158" r="4" fill="#55E6DD" stroke="none"/>
-  <circle cx="920" cy="409" r="4" fill="#55E6DD" stroke="none"/><circle cx="1248" cy="409" r="4" fill="#55E6DD" stroke="none"/>
+  <path d="M921 188H860V143H790M1179 188H1245V143H1328M921 338H860V403H790M1179 338H1245V403H1328" stroke="#48DAB9" stroke-width="1.5" stroke-opacity=".7"/>
+  <path d="M921 188H860V143H790M1179 188H1245V143H1328M921 338H860V403H790M1179 338H1245V403H1328" stroke="#8DFF37" stroke-width="7" stroke-opacity=".15" filter="url(#glowSmall)"/>
+  <path d="M790 143h-26m564 0h-26M790 403h-26m564 0h-26" stroke="#8DFF37" stroke-width="2"/>
+  <circle cx="860" cy="143" r="5" fill="#8DFF37"/><circle cx="1245" cy="143" r="5" fill="#8DFF37"/><circle cx="860" cy="403" r="5" fill="#8DFF37"/><circle cx="1245" cy="403" r="5" fill="#8DFF37"/>
+  <circle cx="860" cy="143" r="10" stroke="#8DFF37" stroke-opacity=".5"><animate attributeName="r" values="5;12;5" dur="2.5s" repeatCount="indefinite"/></circle>
+  <circle cx="1245" cy="403" r="10" stroke="#28E7DB" stroke-opacity=".6"><animate attributeName="r" values="5;12;5" dur="2.1s" repeatCount="indefinite"/></circle>
 </g>
-<circle cx="1084" cy="280" r="155" fill="none" stroke="#84B9E9" stroke-opacity=".13"/>
-<circle cx="1084" cy="280" r="130" fill="none" stroke="#55E6DD" stroke-opacity=".19" stroke-dasharray="2 9"/>
-<circle cx="1084" cy="280" r="106" fill="url(#coreglow)"/>
-<!-- Four modules -->
-<g>
-  <rect x="790" y="105" width="218" height="104" rx="13" fill="url(#mod)" stroke="#55E6DD" stroke-opacity=".35"/>
-  <path d="M808 127h24l10 10v28h-34z" fill="#55E6DD" fill-opacity=".12" stroke="#79F0E2" stroke-opacity=".7"/>
-  <path d="M815 144h8m-4-4v8m9 1 4 4-4 4" stroke="#A8FFF2" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-  <text x="852" y="143" fill="#77E8DD" font-family="Arial" font-size="10" font-weight="700" letter-spacing="1.6">01 / MODEL</text>
-  <text x="852" y="166" fill="#EDF5FF" font-family="Arial" font-size="15" font-weight="700">ARTIFICIAL INTELLIGENCE</text>
-  <text x="852" y="188" fill="#839FBE" font-family="Arial" font-size="10">Patterns · inference · systems</text>
-  <rect x="1160" y="105" width="218" height="104" rx="13" fill="url(#mod)" stroke="#3978FF" stroke-opacity=".45"/>
-  <circle cx="1187" cy="148" r="18" fill="#3978FF" fill-opacity=".15" stroke="#8BB0FF" stroke-opacity=".65"/>
-  <path d="M1178 148h18M1187 139v18M1180 141l14 14m0-14-14 14" stroke="#BBD1FF" stroke-width="1.2"/>
-  <text x="1215" y="143" fill="#8FB2FF" font-family="Arial" font-size="10" font-weight="700" letter-spacing="1.6">02 / ANALYSE</text>
-  <text x="1215" y="166" fill="#EDF5FF" font-family="Arial" font-size="15" font-weight="700">DATA SCIENCE</text>
-  <text x="1215" y="188" fill="#839FBE" font-family="Arial" font-size="10">Signals · context · insight</text>
-  <rect x="790" y="357" width="218" height="104" rx="13" fill="url(#mod)" stroke="#3978FF" stroke-opacity=".4"/>
-  <rect x="808" y="386" width="35" height="28" rx="4" fill="#3978FF" fill-opacity=".15" stroke="#91B4FF" stroke-opacity=".7"/>
-  <path d="M816 394l-5 6 5 6m19-12 5 6-5 6m-8-14-4 16" stroke="#BBD1FF" stroke-width="1.4" fill="none" stroke-linecap="round"/>
-  <text x="852" y="395" fill="#8FB2FF" font-family="Arial" font-size="10" font-weight="700" letter-spacing="1.6">03 / ENGINEER</text>
-  <text x="852" y="418" fill="#EDF5FF" font-family="Arial" font-size="15" font-weight="700">SOFTWARE ENGINEERING</text>
-  <text x="852" y="440" fill="#839FBE" font-family="Arial" font-size="10">Design · code · reliability</text>
-  <rect x="1160" y="357" width="218" height="104" rx="13" fill="url(#mod)" stroke="#55E6DD" stroke-opacity=".35"/>
-  <circle cx="1187" cy="409" r="17" fill="#55E6DD" fill-opacity=".12" stroke="#83F4E6" stroke-opacity=".65"/>
-  <path d="M1187 396v8l7 4m-7 9a9 9 0 1 0 0-18" stroke="#B5FFF4" stroke-width="1.4" fill="none" stroke-linecap="round"/>
-  <text x="1215" y="395" fill="#77E8DD" font-family="Arial" font-size="10" font-weight="700" letter-spacing="1.6">04 / ORCHESTRATE</text>
-  <text x="1215" y="418" fill="#EDF5FF" font-family="Arial" font-size="15" font-weight="700">AUTOMATION</text>
-  <text x="1215" y="440" fill="#839FBE" font-family="Arial" font-size="10">Workflows · integration · delivery</text>
+<g font-family="monospace">
+  <g><rect x="730" y="103" width="185" height="75" rx="8" fill="#0A1717" stroke="#55DDB4" stroke-opacity=".62"/><text x="745" y="125" fill="#82FF75" font-size="9" font-weight="700">01 / INTELLIGENCE</text><text x="745" y="147" fill="#ECFFF4" font-family="Arial" font-size="14" font-weight="700">AI SYSTEMS</text><text x="745" y="164" fill="#749B8D" font-size="9">inference // agents</text></g>
+  <g><rect x="1185" y="103" width="185" height="75" rx="8" fill="#0A111D" stroke="#738BFF" stroke-opacity=".7"/><text x="1200" y="125" fill="#9DB2FF" font-size="9" font-weight="700">02 / SIGNALS</text><text x="1200" y="147" fill="#F1F4FF" font-family="Arial" font-size="14" font-weight="700">DATA SCIENCE</text><text x="1200" y="164" fill="#8390BA" font-size="9">patterns // insight</text></g>
+  <g><rect x="730" y="373" width="185" height="75" rx="8" fill="#0A111D" stroke="#738BFF" stroke-opacity=".7"/><text x="745" y="395" fill="#9DB2FF" font-size="9" font-weight="700">03 / SYSTEMS</text><text x="745" y="417" fill="#F1F4FF" font-family="Arial" font-size="14" font-weight="700">SOFTWARE</text><text x="745" y="434" fill="#8390BA" font-size="9">code // architecture</text></g>
+  <g><rect x="1185" y="373" width="185" height="75" rx="8" fill="#171021" stroke="#F45AD7" stroke-opacity=".72"/><text x="1200" y="395" fill="#FF8BE6" font-size="9" font-weight="700">04 / EXECUTION</text><text x="1200" y="417" fill="#FFF1FC" font-family="Arial" font-size="14" font-weight="700">AUTOMATION</text><text x="1200" y="434" fill="#B18AAE" font-size="9">workflows // repeat</text></g>
 </g>
-<!-- Processor -->
-<g>
-  <circle cx="1084" cy="280" r="82" fill="#55E6DD" fill-opacity=".06" filter="url(#glow)"/>
-  <path d="M1084 174L1168 223V321L1084 370L1000 321V223Z" fill="#071526" stroke="#87E5E8" stroke-opacity=".72" stroke-width="1.5"/>
-  <path d="M1084 190L1153 230V314L1084 354L1015 314V230Z" fill="url(#chipface)" stroke="#3978FF" stroke-opacity=".78" stroke-width="1.3"/>
-  <path d="M1084 190V354M1015 230L1153 314M1153 230L1015 314" stroke="#9FECEB" stroke-opacity=".18"/>
-  <path d="M1050 244H1118V278H1050Z" fill="#55E6DD" fill-opacity=".08" stroke="#55E6DD" stroke-opacity=".65"/>
-  <text x="1084" y="269" fill="#E8FFFD" text-anchor="middle" font-family="Arial" font-size="27" font-weight="800" letter-spacing="-1">AG</text>
-  <text x="1084" y="300" fill="#81E8DE" text-anchor="middle" font-family="Arial" font-size="9" font-weight="700" letter-spacing="2">CORE / 001</text>
-  <path d="M1084 174v-17m0 213v-17m-84-103h-17m185 0h-17m-111-62-12-12m143 143-12-12m0-119 12-12m-143 143-12 12" stroke="#7AE9E0" stroke-width="3" stroke-linecap="round"/>
-  <circle cx="1084" cy="280" r="5" fill="#C0FFF5"/>
-  <circle cx="1084" cy="280" r="96" fill="none" stroke="#55E6DD" stroke-opacity=".17" stroke-dasharray="1 7"/>
+<g font-family="monospace" font-size="9">
+  <text x="730" y="484" fill="#8DFF37" letter-spacing="1.2">SYS.STATUS <tspan fill="#E8FFF0">OPERATIONAL</tspan></text>
+  <text x="953" y="484" fill="#72958A" letter-spacing="1.2">NODE <tspan fill="#D0E9DA">AG-001</tspan></text>
+  <text x="1150" y="484" fill="#72958A" letter-spacing="1.2">MODE <tspan fill="#FF8BE6">BUILD</tspan></text>
+  <path d="M730 493H1367" stroke="#355348"/>
+  <text x="730" y="508" fill="#7B9889">THINK / CODE / TEST / REBUILD</text>
+  <text x="1368" y="508" fill="#8DFF37" text-anchor="end">ACCESS GRANTED <tspan fill="#D6FFE0">▮</tspan></text>
 </g>
-<text x="1378" y="518" fill="#7691B5" text-anchor="end" font-family="Arial" font-size="10" letter-spacing="1.8">LEARN  /  BUILD  /  SHIP</text>
+<rect x="704" y="90" width="686" height="3" fill="#8DFF37" opacity=".0"><animate attributeName="y" values="90;500;90" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.32;0" dur="7s" repeatCount="indefinite"/></rect>
+<rect width="1440" height="560" rx="18" fill="none" stroke="#5DFF70" stroke-opacity=".24"/>
 </svg>
