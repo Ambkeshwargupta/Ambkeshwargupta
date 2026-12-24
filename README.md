@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero.svg" alt="AG Engineering Lab — Ambkeshwar Gupta, B.Tech student in Artificial Intelligence and Data Science, with four connected engineering modules" width="100%" />
+  <img src="./assets/hero.svg" alt="AG Engineering Lab — a cyber command terminal with neon circuits, a central AG processor and AI, data science, software engineering and automation modules" width="100%" />
   <br /><br />
   <a href="https://ambkeshwargupta.github.io/Ambkeshwardigital/">EXPLORE PORTFOLIO ↗</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
