@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180" role="img" aria-labelledby="t d">
+<title id="t">AG Engineering Lab monogram</title><desc id="d">A geometric AG monogram inside an engineering processor and hexagonal frame.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#55E6DD"/><stop offset=".52" stop-color="#3978FF"/><stop offset="1" stop-color="#9B8CFF"/></linearGradient><radialGradient id="b"><stop stop-color="#3978FF" stop-opacity=".32"/><stop offset="1" stop-color="#050914" stop-opacity="0"/></radialGradient></defs>
+<rect width="180" height="180" rx="30" fill="#050914"/><circle cx="90" cy="90" r="77" fill="url(#b)"/>
+<path d="M90 13 157 52v76l-67 39-67-39V52Z" fill="#0A1427" stroke="url(#g)" stroke-width="3"/>
+<path d="M90 28 144 59v62l-54 31-54-31V59Z" fill="none" stroke="#89A9D8" stroke-opacity=".35" stroke-width="1.5"/>
+<path d="M90 41V20m0 140v-21M41 90H20m140 0h-21M56 56 41 41m98 98-15-15m0-68 15-15M56 124l-15 15" stroke="#55E6DD" stroke-width="3" stroke-linecap="round"/>
+<path d="M52 111 74 58h12l24 53H97l-5-13H67l-5 13Zm20-24h16l-8-19Z" fill="#F5F8FF"/>
+<path d="M105 71c-4-8-11-13-21-13" fill="none" stroke="url(#g)" stroke-width="4" stroke-linecap="round"/>
+<path d="M107 96h15v15c-5 5-12 8-21 8-17 0-29-12-29-29" fill="none" stroke="url(#g)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="90" cy="90" r="4" fill="#55E6DD"/>
+</svg>

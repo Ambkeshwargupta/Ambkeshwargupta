@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="208" viewBox="0 0 1320 208" role="img" aria-labelledby="t d">
+<title id="t">Engineering field notes</title><desc id="d">Four project engineering notes on source verification, model boundaries, evidence relationships and data provenance.</desc>
+<rect width="1320" height="208" rx="16" fill="#070F1D" stroke="#22324A"/>
+<g font-family="Arial,Helvetica,sans-serif">
+  <path d="M330 25V183M660 25V183M990 25V183" stroke="#22324A"/>
+  <g transform="translate(28 28)"><text fill="#55E6DD" font-size="11" font-weight="700" letter-spacing="1.8">SB / LOG 001</text><text y="34" fill="#F2F7FF" font-size="18" font-weight="700">Discovery ≠ verification</text><text y="65" fill="#9AADC7" font-size="12">Candidate leads stay queued.</text><text y="84" fill="#9AADC7" font-size="12">People verify organiser sources</text><text y="103" fill="#9AADC7" font-size="12">before a listing is published.</text></g>
+  <g transform="translate(358 28)"><text fill="#86DCA6" font-size="11" font-weight="700" letter-spacing="1.8">FS / LOG 002</text><text y="34" fill="#F2F7FF" font-size="18" font-weight="700">Keep models distinct</text><text y="65" fill="#9AADC7" font-size="12">Photo inference and TOMCAST</text><text y="84" fill="#9AADC7" font-size="12">weather favourability solve</text><text y="103" fill="#9AADC7" font-size="12">different parts of the problem.</text></g>
+  <g transform="translate(688 28)"><text fill="#B6A9FF" font-size="11" font-weight="700" letter-spacing="1.8">OS / LOG 003</text><text y="34" fill="#F2F7FF" font-size="18" font-weight="700">Evidence has boundaries</text><text y="65" fill="#9AADC7" font-size="12">Company registration is not</text><text y="84" fill="#9AADC7" font-size="12">proof of recruiter authority or</text><text y="103" fill="#9AADC7" font-size="12">a specific vacancy's validity.</text></g>
+  <g transform="translate(1018 28)"><text fill="#91C8FF" font-size="11" font-weight="700" letter-spacing="1.8">VG / LOG 004</text><text y="34" fill="#F2F7FF" font-size="18" font-weight="700">Name the data source</text><text y="65" fill="#9AADC7" font-size="12">CAMS Global modelled U.S. AQI</text><text y="84" fill="#9AADC7" font-size="12">is not a CPCB station reading</text><text y="103" fill="#9AADC7" font-size="12">or a street-level measurement.</text></g>
+</g>
+</svg>

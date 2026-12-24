@@ -1,82 +1,95 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="520" viewBox="0 0 1440 520" role="img" aria-labelledby="title desc">
-<title id="title">Ambkeshwar Gupta — independent builder</title>
-<desc id="desc">A cinematic midnight-blue visual identity with an illuminated, rotating geometric AG crystal, orbital rings, and a message about building useful products with AI and technology.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="560" viewBox="0 0 1440 560" role="img" aria-labelledby="t d">
+<title id="t">AG Engineering Lab — Ambkeshwar Gupta</title>
+<desc id="d">A custom engineering identity with a central AG processor connected to artificial intelligence, data science, software engineering and automation modules.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050B18"/><stop offset=".52" stop-color="#0A1832"/><stop offset="1" stop-color="#122B55"/></linearGradient>
-  <radialGradient id="nebula"><stop stop-color="#2367D9" stop-opacity=".48"/><stop offset=".56" stop-color="#123D83" stop-opacity=".18"/><stop offset="1" stop-color="#07142B" stop-opacity="0"/></radialGradient>
-  <radialGradient id="core"><stop stop-color="#A9FFF0" stop-opacity=".55"/><stop offset=".38" stop-color="#43C8D7" stop-opacity=".2"/><stop offset="1" stop-color="#1D67D5" stop-opacity="0"/></radialGradient>
-  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#B7FFF2"/><stop offset=".48" stop-color="#55DCCF"/><stop offset="1" stop-color="#5795FF"/></linearGradient>
-  <linearGradient id="title" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#FFFFFF"/><stop offset=".68" stop-color="#E4F0FF"/><stop offset="1" stop-color="#A5C8FF"/></linearGradient>
-  <linearGradient id="facet1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A0F8EF" stop-opacity=".92"/><stop offset="1" stop-color="#3771CF" stop-opacity=".22"/></linearGradient>
-  <linearGradient id="facet2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#477FE1" stop-opacity=".85"/><stop offset="1" stop-color="#14284F" stop-opacity=".95"/></linearGradient>
-  <linearGradient id="facet3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3ED4CB" stop-opacity=".7"/><stop offset="1" stop-color="#12244B" stop-opacity=".96"/></linearGradient>
-  <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#8DBAFF" stroke-opacity=".055" stroke-width="1"/></pattern>
-  <filter id="blur24" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="24"/></filter>
-  <filter id="blur8" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
-  <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur in="SourceAlpha" stdDeviation="11"/><feOffset dy="12"/><feComponentTransfer><feFuncA type="linear" slope=".35"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050914"/><stop offset=".58" stop-color="#0A1427"/><stop offset="1" stop-color="#102747"/></linearGradient>
+  <radialGradient id="atmo"><stop stop-color="#1D69B8" stop-opacity=".34"/><stop offset=".6" stop-color="#153B75" stop-opacity=".15"/><stop offset="1" stop-color="#061020" stop-opacity="0"/></radialGradient>
+  <radialGradient id="coreglow"><stop stop-color="#55E6DD" stop-opacity=".3"/><stop offset=".55" stop-color="#3978FF" stop-opacity=".12"/><stop offset="1" stop-color="#3978FF" stop-opacity="0"/></radialGradient>
+  <linearGradient id="title" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#F7FAFF"/><stop offset=".75" stop-color="#DCEBFF"/><stop offset="1" stop-color="#9DBEFF"/></linearGradient>
+  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#B5FFF4"/><stop offset=".55" stop-color="#55E6DD"/><stop offset="1" stop-color="#3978FF"/></linearGradient>
+  <linearGradient id="chipface" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#18385C"/><stop offset=".52" stop-color="#0D203B"/><stop offset="1" stop-color="#091426"/></linearGradient>
+  <linearGradient id="mod" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#162A45"/><stop offset="1" stop-color="#0B1628"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#A7C8F5" stroke-opacity=".055"/></pattern>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+  <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="5"/></filter>
 </defs>
-<rect width="1440" height="520" rx="18" fill="url(#bg)"/>
-<rect width="1440" height="520" rx="18" fill="url(#grid)"/>
-<ellipse cx="1090" cy="260" rx="370" ry="280" fill="url(#nebula)"/>
-<ellipse cx="1160" cy="275" rx="185" ry="185" fill="url(#core)" filter="url(#blur24)"/>
-<path d="M0 493H1440" stroke="#8DBAFF" stroke-opacity=".13"/>
-<!-- star field -->
-<g fill="#C6F5FF">
-  <circle cx="630" cy="72" r="1.5" opacity=".75"/><circle cx="700" cy="128" r="1.2" opacity=".5"/><circle cx="784" cy="48" r="1.5" opacity=".7"/>
-  <circle cx="885" cy="85" r="1.2" opacity=".55"/><circle cx="1380" cy="78" r="1.6" opacity=".8"/><circle cx="1323" cy="168" r="1.2" opacity=".6"/>
-  <circle cx="1365" cy="367" r="1.5" opacity=".65"/><circle cx="1260" cy="455" r="1.3" opacity=".6"/><circle cx="790" cy="430" r="1.3" opacity=".7"/>
-  <circle cx="670" cy="374" r="1.4" opacity=".45"/><circle cx="950" cy="458" r="1.3" opacity=".65"/><circle cx="142" cy="414" r="1.1" opacity=".4"/>
-  <circle cx="585" cy="262" r="1.2" opacity=".45"/><circle cx="1225" cy="54" r="1.1" opacity=".6"/><circle cx="1010" cy="25" r="1.4" opacity=".45"/>
+<rect width="1440" height="560" rx="20" fill="url(#bg)"/>
+<rect width="1440" height="560" rx="20" fill="url(#grid)"/>
+<ellipse cx="1092" cy="280" rx="410" ry="320" fill="url(#atmo)"/>
+<ellipse cx="1085" cy="280" rx="180" ry="180" fill="url(#coreglow)" filter="url(#glow)"/>
+<path d="M0 526H1440" stroke="#A6C9F2" stroke-opacity=".15"/>
+<!-- Instrument ticks -->
+<g stroke="#91B4D8" stroke-opacity=".16">
+  <path d="M786 53v16M802 53v9M818 53v16M834 53v9M850 53v16M866 53v9M882 53v16M898 53v9M914 53v16M930 53v9M946 53v16M962 53v9M978 53v16M994 53v9M1010 53v16M1026 53v9M1042 53v16M1058 53v9M1074 53v16M1090 53v9M1106 53v16M1122 53v9M1138 53v16M1154 53v9M1170 53v16M1186 53v9M1202 53v16M1218 53v9M1234 53v16M1250 53v9M1266 53v16M1282 53v9M1298 53v16M1314 53v9M1330 53v16M1346 53v9M1362 53v16"/>
+  <path d="M780 72H1378"/>
 </g>
-<g fill="#74F2E1"><circle cx="650" cy="347" r="3"><animate attributeName="opacity" values=".3;1;.3" dur="3.4s" repeatCount="indefinite"/></circle><circle cx="1350" cy="255" r="2.4"><animate attributeName="opacity" values=".25;1;.25" dur="2.7s" repeatCount="indefinite"/></circle><circle cx="890" cy="111" r="2"><animate attributeName="opacity" values=".2;.9;.2" dur="4s" repeatCount="indefinite"/></circle></g>
-
-<!-- left editorial identity -->
-<rect x="72" y="72" width="8" height="8" rx="4" fill="#78F0DC"/>
-<text x="98" y="82" fill="#A8C0E4" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" letter-spacing="2.5">INDEPENDENT BUILDER  /  AI × PRODUCT</text>
-<text x="70" y="193" fill="url(#title)" font-family="Arial,Helvetica,sans-serif" font-size="63" font-weight="800" letter-spacing="-2.2">AMBKESHWAR</text>
-<text x="70" y="265" fill="url(#title)" font-family="Arial,Helvetica,sans-serif" font-size="68" font-weight="800" letter-spacing="-2.5">GUPTA</text>
-<rect x="74" y="296" width="86" height="5" rx="2.5" fill="#70E7D8"/>
-<rect x="168" y="296" width="48" height="5" rx="2.5" fill="#6F9BFF"/>
-<text x="72" y="356" fill="#C8D9F2" font-family="Arial,Helvetica,sans-serif" font-size="22" letter-spacing=".2">Turning complex ideas into useful products.</text>
-<text x="73" y="394" fill="#8EAED8" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" letter-spacing="2">AI &amp; DATA SCIENCE  ·  WEB  ·  PRODUCT THINKING</text>
-<rect x="72" y="430" width="208" height="42" rx="21" fill="#0D2347" stroke="#66B7D4" stroke-opacity=".6"/>
-<text x="94" y="456" fill="#B4F9ED" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">BUILD  /  LEARN  /  SHIP</text>
-<text x="300" y="456" fill="#839EC6" font-family="Arial,Helvetica,sans-serif" font-size="11" letter-spacing="1">SATI  ·  VIDISHA, INDIA</text>
-
-<!-- instrument rings -->
-<circle cx="1120" cy="260" r="184" fill="#0B1D3B" fill-opacity=".42" stroke="#82B8F8" stroke-opacity=".2"/>
-<circle cx="1120" cy="260" r="156" fill="none" stroke="#A8CFFF" stroke-opacity=".15" stroke-dasharray="2 8"/>
-<circle cx="1120" cy="260" r="130" fill="none" stroke="#89DFF0" stroke-opacity=".18"/>
-<g transform="translate(1120 260)">
-  <g fill="none" stroke-linecap="round">
-    <ellipse rx="230" ry="76" stroke="#63DBD4" stroke-width="2.7" transform="rotate(-28)"/>
-    <ellipse rx="201" ry="63" stroke="#789EFF" stroke-opacity=".8" stroke-width="1.6" transform="rotate(40)"/>
-    <ellipse rx="173" ry="48" stroke="#D4E7FF" stroke-opacity=".33" stroke-width="1.1" transform="rotate(76)"/>
-    <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="58s" repeatCount="indefinite"/>
-  </g>
+<g fill="#B8E7F3" opacity=".65">
+  <circle cx="820" cy="116" r="1.5"/><circle cx="1360" cy="126" r="1.5"/><circle cx="1334" cy="460" r="1.5"/><circle cx="822" cy="461" r="1.5"/>
+  <circle cx="720" cy="238" r="1.2"/><circle cx="1390" cy="288" r="1.2"/><circle cx="740" cy="380" r="1.2"/>
 </g>
-<circle cx="925" cy="337" r="7" fill="#D8FFFA" stroke="#62E3D5" stroke-width="3"><animate attributeName="r" values="5;8;5" dur="2.8s" repeatCount="indefinite"/></circle>
-<circle cx="1286" cy="165" r="5" fill="#AFCBFF"><animate attributeName="opacity" values=".35;1;.35" dur="3s" repeatCount="indefinite"/></circle>
-
-<!-- central faceted crystal / monogram -->
-<g filter="url(#shadow)">
-  <polygon points="1120,133 1181,169 1195,250 1155,337 1083,337 1045,252 1057,170" fill="#142E5D" stroke="#9EDFFF" stroke-opacity=".72" stroke-width="1.6"/>
-  <polygon points="1120,133 1181,169 1120,220 1057,170" fill="url(#facet1)" stroke="#B3FFF3" stroke-opacity=".65"/>
-  <polygon points="1057,170 1120,220 1045,252" fill="url(#facet2)" stroke="#8CD9F4" stroke-opacity=".5"/>
-  <polygon points="1181,169 1195,250 1120,220" fill="url(#facet3)" stroke="#8CD9F4" stroke-opacity=".5"/>
-  <polygon points="1045,252 1120,220 1083,337" fill="#234E87" stroke="#98DFFF" stroke-opacity=".45"/>
-  <polygon points="1120,220 1195,250 1155,337" fill="#193C70" stroke="#98DFFF" stroke-opacity=".45"/>
-  <polygon points="1083,337 1120,220 1155,337" fill="url(#facet2)" stroke="#A5E9F4" stroke-opacity=".65"/>
-  <path d="M1120 133V402M1045 252L1195 250M1057 170L1155 337M1181 169L1083 337" stroke="#D6F6FF" stroke-opacity=".26"/>
-  <path d="M1083 337L1120 370L1155 337" fill="none" stroke="#69E9DB" stroke-opacity=".7" stroke-width="1.4"/>
+<!-- Left editorial block -->
+<rect x="76" y="82" width="8" height="8" rx="4" fill="#55E6DD"/>
+<text x="98" y="91" fill="#A5B9D6" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" letter-spacing="2.5">AG  //  ENGINEERING LAB</text>
+<text x="76" y="196" fill="url(#title)" font-family="Arial,Helvetica,sans-serif" font-size="69" font-weight="800" letter-spacing="-3">AMBKESHWAR</text>
+<text x="76" y="274" fill="url(#title)" font-family="Arial,Helvetica,sans-serif" font-size="76" font-weight="800" letter-spacing="-3.5">GUPTA</text>
+<rect x="80" y="310" width="82" height="4" rx="2" fill="#55E6DD"/>
+<rect x="169" y="310" width="38" height="4" rx="2" fill="#3978FF"/>
+<text x="76" y="359" fill="#D7E4F7" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" letter-spacing=".6">B.TECH STUDENT</text>
+<text x="76" y="387" fill="#9DB3D1" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" letter-spacing="1.4">ARTIFICIAL INTELLIGENCE &amp; DATA SCIENCE</text>
+<text x="76" y="439" fill="#F3F7FF" font-family="Arial,Helvetica,sans-serif" font-size="22">Learn deeply. Build deliberately.</text>
+<text x="76" y="468" fill="#55E6DD" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700">Ship useful technology.</text>
+<text x="78" y="510" fill="#829AB9" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="1.6">SATI  /  VIDISHA  /  INDIA</text>
+<path d="M350 506H650" stroke="#8CA9CB" stroke-opacity=".18"/>
+<text x="666" y="510" fill="#7F98B8" font-family="Arial,Helvetica,sans-serif" font-size="10" letter-spacing="1.6">STUDENT ENGINEER · ALWAYS IN PROGRESS</text>
+<!-- Right engineering ecosystem -->
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M1084 280L920 158H853M1084 280L1248 158H1326M1084 280L920 409H853M1084 280L1248 409H1326" stroke="#55E6DD" stroke-opacity=".4" stroke-width="1.7"/>
+  <path d="M1084 280L920 158H853M1084 280L1248 158H1326M1084 280L920 409H853M1084 280L1248 409H1326" stroke="#3978FF" stroke-opacity=".3" stroke-width="7" filter="url(#soft)"/>
+  <circle cx="920" cy="158" r="4" fill="#55E6DD" stroke="none"/><circle cx="1248" cy="158" r="4" fill="#55E6DD" stroke="none"/>
+  <circle cx="920" cy="409" r="4" fill="#55E6DD" stroke="none"/><circle cx="1248" cy="409" r="4" fill="#55E6DD" stroke="none"/>
 </g>
-<circle cx="1120" cy="255" r="58" fill="url(#core)" filter="url(#blur8)"/>
-<text x="1120" y="269" fill="#F2FFFF" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="800" letter-spacing="-1">AG</text>
-<text x="1365" y="61" fill="#91B3DD" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="2">AG  /  001</text>
-<text x="925" y="465" fill="#66DCCF" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" letter-spacing="1.7">01  BUILD</text>
-<path d="M925 444H1000" stroke="#69CDE0" stroke-opacity=".65"/>
-<text x="1041" y="465" fill="#9BB6D9" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" letter-spacing="1.7">02  DESIGN</text>
-<path d="M1041 444H1126" stroke="#69CDE0" stroke-opacity=".45"/>
-<text x="1174" y="465" fill="#9BB6D9" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" letter-spacing="1.7">03  DEPLOY</text>
-<path d="M1174 444H1260" stroke="#69CDE0" stroke-opacity=".45"/>
+<circle cx="1084" cy="280" r="155" fill="none" stroke="#84B9E9" stroke-opacity=".13"/>
+<circle cx="1084" cy="280" r="130" fill="none" stroke="#55E6DD" stroke-opacity=".19" stroke-dasharray="2 9"/>
+<circle cx="1084" cy="280" r="106" fill="url(#coreglow)"/>
+<!-- Four modules -->
+<g>
+  <rect x="790" y="105" width="218" height="104" rx="13" fill="url(#mod)" stroke="#55E6DD" stroke-opacity=".35"/>
+  <path d="M808 127h24l10 10v28h-34z" fill="#55E6DD" fill-opacity=".12" stroke="#79F0E2" stroke-opacity=".7"/>
+  <path d="M815 144h8m-4-4v8m9 1 4 4-4 4" stroke="#A8FFF2" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <text x="852" y="143" fill="#77E8DD" font-family="Arial" font-size="10" font-weight="700" letter-spacing="1.6">01 / MODEL</text>
+  <text x="852" y="166" fill="#EDF5FF" font-family="Arial" font-size="15" font-weight="700">ARTIFICIAL INTELLIGENCE</text>
+  <text x="852" y="188" fill="#839FBE" font-family="Arial" font-size="10">Patterns · inference · systems</text>
+  <rect x="1160" y="105" width="218" height="104" rx="13" fill="url(#mod)" stroke="#3978FF" stroke-opacity=".45"/>
+  <circle cx="1187" cy="148" r="18" fill="#3978FF" fill-opacity=".15" stroke="#8BB0FF" stroke-opacity=".65"/>
+  <path d="M1178 148h18M1187 139v18M1180 141l14 14m0-14-14 14" stroke="#BBD1FF" stroke-width="1.2"/>
+  <text x="1215" y="143" fill="#8FB2FF" font-family="Arial" font-size="10" font-weight="700" letter-spacing="1.6">02 / ANALYSE</text>
+  <text x="1215" y="166" fill="#EDF5FF" font-family="Arial" font-size="15" font-weight="700">DATA SCIENCE</text>
+  <text x="1215" y="188" fill="#839FBE" font-family="Arial" font-size="10">Signals · context · insight</text>
+  <rect x="790" y="357" width="218" height="104" rx="13" fill="url(#mod)" stroke="#3978FF" stroke-opacity=".4"/>
+  <rect x="808" y="386" width="35" height="28" rx="4" fill="#3978FF" fill-opacity=".15" stroke="#91B4FF" stroke-opacity=".7"/>
+  <path d="M816 394l-5 6 5 6m19-12 5 6-5 6m-8-14-4 16" stroke="#BBD1FF" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+  <text x="852" y="395" fill="#8FB2FF" font-family="Arial" font-size="10" font-weight="700" letter-spacing="1.6">03 / ENGINEER</text>
+  <text x="852" y="418" fill="#EDF5FF" font-family="Arial" font-size="15" font-weight="700">SOFTWARE ENGINEERING</text>
+  <text x="852" y="440" fill="#839FBE" font-family="Arial" font-size="10">Design · code · reliability</text>
+  <rect x="1160" y="357" width="218" height="104" rx="13" fill="url(#mod)" stroke="#55E6DD" stroke-opacity=".35"/>
+  <circle cx="1187" cy="409" r="17" fill="#55E6DD" fill-opacity=".12" stroke="#83F4E6" stroke-opacity=".65"/>
+  <path d="M1187 396v8l7 4m-7 9a9 9 0 1 0 0-18" stroke="#B5FFF4" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+  <text x="1215" y="395" fill="#77E8DD" font-family="Arial" font-size="10" font-weight="700" letter-spacing="1.6">04 / ORCHESTRATE</text>
+  <text x="1215" y="418" fill="#EDF5FF" font-family="Arial" font-size="15" font-weight="700">AUTOMATION</text>
+  <text x="1215" y="440" fill="#839FBE" font-family="Arial" font-size="10">Workflows · integration · delivery</text>
+</g>
+<!-- Processor -->
+<g>
+  <circle cx="1084" cy="280" r="82" fill="#55E6DD" fill-opacity=".06" filter="url(#glow)"/>
+  <path d="M1084 174L1168 223V321L1084 370L1000 321V223Z" fill="#071526" stroke="#87E5E8" stroke-opacity=".72" stroke-width="1.5"/>
+  <path d="M1084 190L1153 230V314L1084 354L1015 314V230Z" fill="url(#chipface)" stroke="#3978FF" stroke-opacity=".78" stroke-width="1.3"/>
+  <path d="M1084 190V354M1015 230L1153 314M1153 230L1015 314" stroke="#9FECEB" stroke-opacity=".18"/>
+  <path d="M1050 244H1118V278H1050Z" fill="#55E6DD" fill-opacity=".08" stroke="#55E6DD" stroke-opacity=".65"/>
+  <text x="1084" y="269" fill="#E8FFFD" text-anchor="middle" font-family="Arial" font-size="27" font-weight="800" letter-spacing="-1">AG</text>
+  <text x="1084" y="300" fill="#81E8DE" text-anchor="middle" font-family="Arial" font-size="9" font-weight="700" letter-spacing="2">CORE / 001</text>
+  <path d="M1084 174v-17m0 213v-17m-84-103h-17m185 0h-17m-111-62-12-12m143 143-12-12m0-119 12-12m-143 143-12 12" stroke="#7AE9E0" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="1084" cy="280" r="5" fill="#C0FFF5"/>
+  <circle cx="1084" cy="280" r="96" fill="none" stroke="#55E6DD" stroke-opacity=".17" stroke-dasharray="1 7"/>
+</g>
+<text x="1378" y="518" fill="#7691B5" text-anchor="end" font-family="Arial" font-size="10" letter-spacing="1.8">LEARN  /  BUILD  /  SHIP</text>
 </svg>

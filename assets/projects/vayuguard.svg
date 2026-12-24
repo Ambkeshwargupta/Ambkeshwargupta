@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="228" viewBox="0 0 720 228" role="img" aria-labelledby="t d">
+<title id="t">VayuGuard project artwork</title><desc id="d">A sky-blue environmental data instrument with layered wind paths and pollutant trend bars.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08172B"/><stop offset="1" stop-color="#17466A"/></linearGradient><radialGradient id="gl"><stop stop-color="#64C7FF" stop-opacity=".34"/><stop offset="1" stop-color="#64C7FF" stop-opacity="0"/></radialGradient></defs>
+<rect width="720" height="228" rx="16" fill="url(#bg)"/><rect x="1" y="1" width="718" height="226" rx="15" fill="none" stroke="#6AC9FF" stroke-opacity=".33"/>
+<g stroke="#ABDFFF" stroke-opacity=".08"><path d="M0 45H720M0 90H720M0 135H720M0 180H720M45 0V228M90 0V228M135 0V228M180 0V228"/></g>
+<text x="30" y="38" fill="#8BD3FF" font-family="Arial" font-size="10" font-weight="700" letter-spacing="2">PROJECT 004 / ENVIRONMENTAL INTELLIGENCE</text>
+<text x="30" y="96" fill="#F4FAFF" font-family="Arial" font-size="39" font-weight="700">VayuGuard</text>
+<text x="32" y="130" fill="#C8DDF0" font-family="Arial" font-size="14">A city air desk for understanding forecasts and planning.</text>
+<rect x="30" y="164" width="108" height="4" rx="2" fill="#64C7FF"/><text x="151" y="170" fill="#B4D0E9" font-family="Arial" font-size="10" font-weight="700" letter-spacing="1.5">MODEL OUTPUT / CONTEXT / ACTION</text>
+<circle cx="574" cy="111" r="91" fill="url(#gl)"/>
+<g transform="translate(574 110)" fill="none">
+  <circle r="67" stroke="#7ACFFF" stroke-opacity=".35"/><circle r="52" stroke="#7ACFFF" stroke-opacity=".19" stroke-dasharray="3 7"/>
+  <path d="M-48-29C-20-49 18-40 39-24M-58-2C-22-23 19-15 57-1M-45 27C-13 5 18 11 48 26" stroke="#B4E9FF" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M-39 49V31M-18 49V13M3 49V-8M24 49V5M45 49V-17" stroke="#64C7FF" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+  <path d="M-39 49H50" stroke="#A8DBF9" stroke-opacity=".65"/>
+  <circle cx="39" cy="-24" r="4" fill="#BDEEFF"/><circle cx="57" cy="-1" r="4" fill="#BDEEFF"/><circle cx="48" cy="26" r="4" fill="#BDEEFF"/>
+</g>
+<text x="577" y="210" fill="#B2D8F1" font-family="Arial" font-size="9" font-weight="700" letter-spacing="1.7" text-anchor="middle">MODELLED U.S. AQI · NOT CPCB STATION DATA</text>
+</svg>

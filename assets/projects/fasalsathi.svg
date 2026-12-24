@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="228" viewBox="0 0 720 228" role="img" aria-labelledby="t d">
+<title id="t">FasalSathi project artwork</title><desc id="d">An emerald technical illustration combining a tomato leaf, a weather grid and a crop assessment signal.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071A1B"/><stop offset="1" stop-color="#124A39"/></linearGradient><radialGradient id="gl"><stop stop-color="#8DE6A6" stop-opacity=".3"/><stop offset="1" stop-color="#8DE6A6" stop-opacity="0"/></radialGradient></defs>
+<rect width="720" height="228" rx="16" fill="url(#bg)"/><rect x="1" y="1" width="718" height="226" rx="15" fill="none" stroke="#8DE6A6" stroke-opacity=".32"/>
+<g stroke="#C3F1CF" stroke-opacity=".08"><path d="M0 45H720M0 90H720M0 135H720M0 180H720M45 0V228M90 0V228M135 0V228M180 0V228"/></g>
+<text x="30" y="38" fill="#A8E8B7" font-family="Arial" font-size="10" font-weight="700" letter-spacing="2">PROJECT 002 / AGRICULTURAL ASSISTANCE</text>
+<text x="30" y="96" fill="#F4FFF7" font-family="Arial" font-size="39" font-weight="700">FasalSathi</text>
+<text x="32" y="130" fill="#C6E4D0" font-family="Arial" font-size="14">Tomato photo assessment + weather-based disease-risk context.</text>
+<rect x="30" y="164" width="108" height="4" rx="2" fill="#8DE6A6"/><text x="151" y="170" fill="#B5DCC0" font-family="Arial" font-size="10" font-weight="700" letter-spacing="1.5">FIELD DATA / CROP / WEATHER</text>
+<circle cx="574" cy="111" r="91" fill="url(#gl)"/>
+<g transform="translate(577 113)">
+  <circle r="69" fill="#0C3529" fill-opacity=".55" stroke="#8DE6A6" stroke-opacity=".45"/>
+  <circle r="53" fill="none" stroke="#A7E8B8" stroke-opacity=".22" stroke-dasharray="3 7"/>
+  <path d="M-7 44C-65 13-38-50 12-53C55-16 33 34-7 44Z" fill="#68C889" fill-opacity=".26" stroke="#B4F0C3" stroke-width="2.3"/>
+  <path d="M-7 43L16-40M-2 20L-29-5M6 0L32-10M-9 28L-34 26" fill="none" stroke="#D9FFE1" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M-43 -47h18m-9-9v18M35 37h23m-11-11v23" stroke="#8DE6A6" stroke-width="1.7" stroke-linecap="round"/>
+  <circle cx="40" cy="-42" r="12" fill="#183F34" stroke="#8DE6A6" stroke-opacity=".75"/>
+  <path d="M40 -49v7l5 3" stroke="#CBF8D5" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+</g>
+<text x="577" y="210" fill="#A6D5B3" font-family="Arial" font-size="9" font-weight="700" letter-spacing="1.7" text-anchor="middle">TOMATO-FOCUSED PROTOTYPE</text>
+</svg>
