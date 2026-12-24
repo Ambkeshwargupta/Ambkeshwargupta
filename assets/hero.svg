@@ -1,105 +1,129 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="560" viewBox="0 0 1440 560" role="img" aria-labelledby="title desc">
 <title id="title">AG Engineering Lab — Ambkeshwar Gupta</title>
-<desc id="desc">A high-energy cyber engineering command interface for Ambkeshwar Gupta, with terminal windows, matrix code, neon circuit routes and a geometric AG processor at the centre of four software disciplines.</desc>
+<desc id="desc">An editorial, cinematic engineering identity. Ambkeshwar Gupta's name is set beside an original isometric computational structure with four connected fields: artificial intelligence, data science, software engineering and automation.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#030609"/><stop offset=".48" stop-color="#07101A"/><stop offset="1" stop-color="#101328"/></linearGradient>
-  <radialGradient id="greenFog"><stop stop-color="#8DFF37" stop-opacity=".24"/><stop offset="1" stop-color="#8DFF37" stop-opacity="0"/></radialGradient>
-  <radialGradient id="cyanFog"><stop stop-color="#28E7DB" stop-opacity=".21"/><stop offset="1" stop-color="#28E7DB" stop-opacity="0"/></radialGradient>
-  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#132A2B" stop-opacity=".95"/><stop offset="1" stop-color="#0B1321" stop-opacity=".96"/></linearGradient>
-  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#A5FF6D" stroke-opacity=".065" stroke-width="1"/></pattern>
-  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#B7FFE3" stroke-opacity=".06"/></pattern>
-  <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="16"/></filter>
-  <filter id="glowSmall" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="5"/></filter>
-  <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="12"/><feOffset dy="10"/><feComponentTransfer><feFuncA type="linear" slope=".5"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  <clipPath id="screenClip"><rect x="720" y="42" width="670" height="465" rx="18"/></clipPath>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070B16"/><stop offset=".52" stop-color="#0C172B"/><stop offset="1" stop-color="#111F38"/></linearGradient>
+ <radialGradient id="aura"><stop stop-color="#477DFF" stop-opacity=".29"/><stop offset=".55" stop-color="#477DFF" stop-opacity=".08"/><stop offset="1" stop-color="#477DFF" stop-opacity="0"/></radialGradient>
+ <radialGradient id="aura2"><stop stop-color="#54DCCD" stop-opacity=".17"/><stop offset="1" stop-color="#54DCCD" stop-opacity="0"/></radialGradient>
+ <linearGradient id="paper" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#F7FAFF"/><stop offset="1" stop-color="#BFD0E8"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7EACFF"/><stop offset=".5" stop-color="#477BEB"/><stop offset="1" stop-color="#244A91"/></linearGradient>
+ <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#B4FFF1"/><stop offset=".55" stop-color="#55DCCB"/><stop offset="1" stop-color="#2585A7"/></linearGradient>
+ <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#C1B9FF"/><stop offset="1" stop-color="#6755C3"/></linearGradient>
+ <linearGradient id="top" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3B628F"/><stop offset=".5" stop-color="#203B61"/><stop offset="1" stop-color="#162946"/></linearGradient>
+ <linearGradient id="left" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1D3D66"/><stop offset="1" stop-color="#0B172A"/></linearGradient>
+ <linearGradient id="right" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#284B7C"/><stop offset="1" stop-color="#0B162A"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#253C5D" stop-opacity=".85"/><stop offset="1" stop-color="#101B2D" stop-opacity=".96"/></linearGradient>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#BDD2F3" stroke-opacity=".048"/></pattern>
+ <pattern id="micro" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M8 0H0V8" fill="none" stroke="#C4D8FA" stroke-opacity=".07" stroke-width=".6"/></pattern>
+ <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="26"/></filter>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="12"/><feOffset dy="16"/><feComponentTransfer><feFuncA type="linear" slope=".42"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="smallShadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="6"/><feOffset dy="7"/><feComponentTransfer><feFuncA type="linear" slope=".27"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
+
 <rect width="1440" height="560" rx="18" fill="url(#bg)"/>
 <rect width="1440" height="560" rx="18" fill="url(#grid)"/>
-<rect width="1440" height="560" rx="18" fill="url(#scan)"/>
-<ellipse cx="1080" cy="260" rx="480" ry="360" fill="url(#greenFog)"/>
-<ellipse cx="1190" cy="280" rx="350" ry="310" fill="url(#cyanFog)"/>
-<path d="M0 22H1440M0 538H1440" stroke="#70FF57" stroke-opacity=".22"/>
-<path d="M24 24h42m-42 0v42m1392-42h-42m42 0v42M24 536h42m-42 0v-42m1392 42h-42m42 0v-42" stroke="#8DFF37" stroke-width="2" stroke-opacity=".7" fill="none"/>
-<g>
-  <rect x="58" y="54" width="7" height="7" rx="1" fill="#8DFF37"><animate attributeName="opacity" values="1;.25;1" dur="1.2s" repeatCount="indefinite"/></rect>
-  <text x="80" y="63" fill="#B9FF78" font-family="monospace" font-size="13" font-weight="700" letter-spacing="2.5">AG // ENGINEERING LAB</text>
-  <text x="573" y="63" fill="#718A90" font-family="monospace" font-size="10" letter-spacing="1.8" text-anchor="end">SESSION_001 / INDIA</text>
-  <path d="M58 82H625" stroke="#38534A" stroke-width="1"/><path d="M58 82H178" stroke="#8DFF37" stroke-width="2.5"/>
-  <text x="54" y="190" fill="#F2F7F3" font-family="Arial,Helvetica,sans-serif" font-size="70" font-weight="900" letter-spacing="-4">AMBKESHWAR</text>
-  <text x="55" y="267" fill="#F2F7F3" font-family="Arial,Helvetica,sans-serif" font-size="82" font-weight="900" letter-spacing="-4.5">GUPTA<tspan fill="#8DFF37">.</tspan></text>
-  <clipPath id="nameSliceA"><rect x="56" y="151" width="485" height="6"/></clipPath>
-  <clipPath id="nameSliceB"><rect x="58" y="232" width="290" height="5"/></clipPath>
-  <text x="64" y="190" fill="#FF4CD8" opacity=".8" clip-path="url(#nameSliceA)" font-family="Arial,Helvetica,sans-serif" font-size="70" font-weight="900" letter-spacing="-4">AMBKESHWAR</text>
-  <text x="51" y="267" fill="#27E7DB" opacity=".8" clip-path="url(#nameSliceB)" font-family="Arial,Helvetica,sans-serif" font-size="82" font-weight="900" letter-spacing="-4.5">GUPTA.</text>
-  <path d="M56 153h38m8 0h14M58 234h22m7 0h9" stroke="#8DFF37" stroke-width="2" opacity=".9"/>
-  <rect x="60" y="292" width="11" height="11" fill="#8DFF37"/>
-  <text x="84" y="302" fill="#E5F4E9" font-family="monospace" font-size="15" font-weight="700" letter-spacing="1.2">B.TECH STUDENT</text>
-  <text x="60" y="329" fill="#90B5A3" font-family="monospace" font-size="12" font-weight="700" letter-spacing="1.35">ARTIFICIAL INTELLIGENCE &amp; DATA SCIENCE</text>
-  <text x="60" y="385" fill="#FFFFFF" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="800" letter-spacing="-.6">THINK. CODE. <tspan fill="#8DFF37">REBUILD.</tspan></text>
-  <text x="61" y="410" fill="#89A39B" font-family="monospace" font-size="11" letter-spacing="1.2">LEARN FAST / EXPERIMENT OFTEN / SHIP USEFUL</text>
+<ellipse cx="1090" cy="278" rx="460" ry="340" fill="url(#aura)"/>
+<ellipse cx="1170" cy="285" rx="300" ry="250" fill="url(#aura2)"/>
+<path d="M0 1H1440M0 559H1440" stroke="#B7C9E4" stroke-opacity=".12"/>
+
+<!-- Editorial identity -->
+<g font-family="Inter, ui-sans-serif, Arial, sans-serif">
+ <g transform="translate(76 67)">
+  <rect width="31" height="31" rx="9" fill="#162842" stroke="#82A8ED" stroke-opacity=".55"/>
+  <path d="M8 21 15.5 8 23 21M11 16h9" fill="none" stroke="url(#teal)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="45" y="20" fill="#B8C9E2" font-size="11" font-weight="700" letter-spacing="2.4">AG  /  ENGINEERING LAB</text>
+ </g>
+ <text x="76" y="210" fill="url(#paper)" font-size="76" font-weight="800" letter-spacing="-5.4">Ambkeshwar</text>
+ <text x="76" y="290" fill="url(#paper)" font-size="86" font-weight="800" letter-spacing="-6">Gupta<tspan fill="#79A1FF">.</tspan></text>
+ <path d="M79 322H158" stroke="#58DCCF" stroke-width="4" stroke-linecap="round"/>
+ <path d="M168 322H205" stroke="#658FFF" stroke-width="4" stroke-linecap="round"/>
+ <text x="76" y="370" fill="#EDF3FC" font-size="16" font-weight="700" letter-spacing="1.15">B.TECH  /  ARTIFICIAL INTELLIGENCE &amp; DATA SCIENCE</text>
+ <text x="76" y="416" fill="#A9BBD4" font-size="21" font-weight="500">Learning deeply. Building what matters.</text>
+ <text x="78" y="482" fill="#7C91AE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600" letter-spacing="1.8">SATI  ·  VIDISHA  ·  INDIA</text>
+ <path d="M76 502H602" stroke="#8199BB" stroke-opacity=".2"/>
+ <text x="76" y="526" fill="#7C91AE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.5">STUDENT ENGINEER  /  ALWAYS IN PROGRESS</text>
 </g>
-<g filter="url(#shadow)">
-  <rect x="58" y="438" width="568" height="80" rx="9" fill="#07110F" stroke="#355A43" stroke-width="1.2"/>
-  <path d="M58 461H626" stroke="#294438"/>
-  <circle cx="76" cy="450" r="3" fill="#FF5D5D"/><circle cx="88" cy="450" r="3" fill="#FFC15C"/><circle cx="100" cy="450" r="3" fill="#8DFF37"/>
-  <text x="119" y="454" fill="#789D83" font-family="monospace" font-size="9" letter-spacing="1.2">AG_TERMINAL / zsh — 80×24</text>
-  <text x="74" y="482" fill="#8DFF37" font-family="monospace" font-size="12">ambkeshwar@ag-lab <tspan fill="#D7E9D8">~ %</tspan></text>
-  <text x="278" y="482" fill="#EAF6EE" font-family="monospace" font-size="12">./build-ideas.sh --ship</text>
-  <text x="74" y="503" fill="#6DBB83" font-family="monospace" font-size="11">[ learning ]  [ building ]  [ iterating ]</text>
-  <rect x="437" y="491" width="8" height="15" fill="#8DFF37"><animate attributeName="opacity" values="1;0;1" dur=".85s" repeatCount="indefinite"/></rect>
-  <text x="604" y="503" fill="#627B70" font-family="monospace" font-size="9" text-anchor="end">SATI / VIDISHA</text>
+
+<!-- Architectural stage -->
+<ellipse cx="1088" cy="340" rx="300" ry="126" fill="#477BEB" opacity=".12" filter="url(#blur)"/>
+<g fill="none" stroke="#8EADD7" stroke-opacity=".18">
+ <path d="M700 490 1065 291 1440 493M746 522 1065 350 1397 522M854 550 1065 409 1280 550"/>
+ <path d="M812 544 1065 291M930 550 1065 291M1200 550 1065 291M1320 544 1065 291"/>
+ <path d="M772 503H1405M831 468H1352M904 431H1290M972 395H1228"/>
 </g>
-<g>
-  <rect x="704" y="42" width="686" height="476" rx="18" fill="#060C13" stroke="#3A6050" stroke-width="1.2"/>
-  <rect x="704" y="42" width="686" height="36" rx="18" fill="#101B21"/>
-  <path d="M704 78H1390" stroke="#42624F"/>
-  <circle cx="726" cy="60" r="4" fill="#FF5E72"/><circle cx="740" cy="60" r="4" fill="#F6C85C"/><circle cx="754" cy="60" r="4" fill="#8DFF37"/>
-  <text x="775" y="64" fill="#9FBAA8" font-family="monospace" font-size="10" letter-spacing="1.5">ROOT // AG_CORE // COMMAND_NODE</text>
-  <text x="1367" y="64" fill="#8DFF37" font-family="monospace" font-size="9" text-anchor="end">● ONLINE</text>
-</g>
-<g clip-path="url(#screenClip)" font-family="monospace" font-size="10" opacity=".28">
-  <g fill="#7BFF67">
-    <text x="738" y="112">0101<tspan x="738" dy="15">1010</tspan><tspan x="738" dy="15">0011</tspan><tspan x="738" dy="15">1100</tspan><tspan x="738" dy="15">0110</tspan><animate attributeName="y" values="112;206;112" dur="13s" repeatCount="indefinite"/></text>
-    <text x="1360" y="106">1100<tspan x="1360" dy="15">0011</tspan><tspan x="1360" dy="15">1110</tspan><tspan x="1360" dy="15">0101</tspan><tspan x="1360" dy="15">1001</tspan><animate attributeName="y" values="106;202;106" dur="11s" repeatCount="indefinite"/></text>
-    <text x="1285" y="465">0x41<tspan x="1285" dy="15">0x47</tspan><tspan x="1285" dy="15">0x01</tspan><animate attributeName="y" values="465;360;465" dur="9s" repeatCount="indefinite"/></text>
-  </g>
-  <g fill="#35E7DB" opacity=".7"><text x="805" y="342">101101</text><text x="1304" y="262">001110</text><text x="780" y="289">0xAG</text></g>
-</g>
-<g filter="url(#shadow)">
-  <ellipse cx="1050" cy="275" rx="210" ry="177" fill="url(#greenFog)" filter="url(#glow)"/>
-  <path d="M1050 112L1179 187V337L1050 412L921 337V187Z" fill="#050B11" stroke="#8DFF37" stroke-width="2" stroke-opacity=".78"/>
-  <path d="M1050 132L1160 195V322L1050 386L940 322V195Z" fill="url(#glass)" stroke="#42D9BA" stroke-width="1.5"/>
-  <path d="M1050 132L1160 195L1050 248L940 195Z" fill="#173E38" stroke="#82FF64" stroke-opacity=".8"/>
-  <path d="M940 195L1050 248V386L940 322Z" fill="#0C2829" stroke="#40D7C6" stroke-opacity=".66"/>
-  <path d="M1160 195L1050 248V386L1160 322Z" fill="#10233A" stroke="#6F8FFF" stroke-opacity=".72"/>
-  <path d="M1050 132V248M1050 248V386M940 195L1160 322M1160 195L940 322" fill="none" stroke="#C8FFE0" stroke-opacity=".28"/>
-  <path d="M1000 220L1050 193L1100 220V285L1050 314L1000 285Z" fill="#06110F" stroke="#9BFF62" stroke-width="1.5"/>
-  <text x="1050" y="270" fill="#F4FFF1" font-family="Arial" font-size="43" font-weight="900" text-anchor="middle" letter-spacing="-2">AG</text>
-  <text x="1050" y="292" fill="#8DFF37" font-family="monospace" font-size="9" font-weight="700" text-anchor="middle" letter-spacing="2">CORE_0x01</text>
-  <path d="M1050 112v-23m0 346v-23M921 187l-20-12m278 174 20 12m-278 0-20 12m278-186 20-12" stroke="#8DFF37" stroke-width="3" stroke-linecap="round"/>
-</g>
+
+<!-- Routed light paths -->
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M921 188H860V143H790M1179 188H1245V143H1328M921 338H860V403H790M1179 338H1245V403H1328" stroke="#48DAB9" stroke-width="1.5" stroke-opacity=".7"/>
-  <path d="M921 188H860V143H790M1179 188H1245V143H1328M921 338H860V403H790M1179 338H1245V403H1328" stroke="#8DFF37" stroke-width="7" stroke-opacity=".15" filter="url(#glowSmall)"/>
-  <path d="M790 143h-26m564 0h-26M790 403h-26m564 0h-26" stroke="#8DFF37" stroke-width="2"/>
-  <circle cx="860" cy="143" r="5" fill="#8DFF37"/><circle cx="1245" cy="143" r="5" fill="#8DFF37"/><circle cx="860" cy="403" r="5" fill="#8DFF37"/><circle cx="1245" cy="403" r="5" fill="#8DFF37"/>
-  <circle cx="860" cy="143" r="10" stroke="#8DFF37" stroke-opacity=".5"><animate attributeName="r" values="5;12;5" dur="2.5s" repeatCount="indefinite"/></circle>
-  <circle cx="1245" cy="403" r="10" stroke="#28E7DB" stroke-opacity=".6"><animate attributeName="r" values="5;12;5" dur="2.1s" repeatCount="indefinite"/></circle>
+ <path d="M1031 266 926 190 887 190 858 155" stroke="#64DCCE" stroke-width="1.5" stroke-opacity=".78"/>
+ <path d="M1128 267 1214 189 1278 189 1310 155" stroke="#83A4FF" stroke-width="1.5" stroke-opacity=".78"/>
+ <path d="M1030 360 926 420 887 420 858 453" stroke="#64DCCE" stroke-width="1.5" stroke-opacity=".7"/>
+ <path d="M1128 360 1214 420 1278 420 1310 453" stroke="#AD9CFF" stroke-width="1.5" stroke-opacity=".8"/>
+ <path d="M1031 266 926 190 887 190 858 155M1128 267 1214 189 1278 189 1310 155M1030 360 926 420 887 420 858 453M1128 360 1214 420 1278 420 1310 453" stroke="#5DDDD3" stroke-width="7" stroke-opacity=".09" filter="url(#blur)"/>
 </g>
-<g font-family="monospace">
-  <g><rect x="730" y="103" width="185" height="75" rx="8" fill="#0A1717" stroke="#55DDB4" stroke-opacity=".62"/><text x="745" y="125" fill="#82FF75" font-size="9" font-weight="700">01 / INTELLIGENCE</text><text x="745" y="147" fill="#ECFFF4" font-family="Arial" font-size="14" font-weight="700">AI SYSTEMS</text><text x="745" y="164" fill="#749B8D" font-size="9">inference // agents</text></g>
-  <g><rect x="1185" y="103" width="185" height="75" rx="8" fill="#0A111D" stroke="#738BFF" stroke-opacity=".7"/><text x="1200" y="125" fill="#9DB2FF" font-size="9" font-weight="700">02 / SIGNALS</text><text x="1200" y="147" fill="#F1F4FF" font-family="Arial" font-size="14" font-weight="700">DATA SCIENCE</text><text x="1200" y="164" fill="#8390BA" font-size="9">patterns // insight</text></g>
-  <g><rect x="730" y="373" width="185" height="75" rx="8" fill="#0A111D" stroke="#738BFF" stroke-opacity=".7"/><text x="745" y="395" fill="#9DB2FF" font-size="9" font-weight="700">03 / SYSTEMS</text><text x="745" y="417" fill="#F1F4FF" font-family="Arial" font-size="14" font-weight="700">SOFTWARE</text><text x="745" y="434" fill="#8390BA" font-size="9">code // architecture</text></g>
-  <g><rect x="1185" y="373" width="185" height="75" rx="8" fill="#171021" stroke="#F45AD7" stroke-opacity=".72"/><text x="1200" y="395" fill="#FF8BE6" font-size="9" font-weight="700">04 / EXECUTION</text><text x="1200" y="417" fill="#FFF1FC" font-family="Arial" font-size="14" font-weight="700">AUTOMATION</text><text x="1200" y="434" fill="#B18AAE" font-size="9">workflows // repeat</text></g>
+<g fill="#D7FFF8"><circle cx="926" cy="190" r="3.5"/><circle cx="1214" cy="189" r="3.5"/><circle cx="926" cy="420" r="3.5"/><circle cx="1214" cy="420" r="3.5"/></g>
+
+<!-- Disciplines as precision glass panels -->
+<g font-family="Inter, ui-sans-serif, Arial, sans-serif" filter="url(#smallShadow)">
+ <g transform="translate(720 112)">
+  <path d="M0 10 13 0H190L203 10V67L190 77H13L0 67Z" fill="url(#glass)" stroke="#61D9CB" stroke-opacity=".6"/>
+  <rect x="16" y="22" width="34" height="34" rx="9" fill="#1D4147" stroke="#72E2D6" stroke-opacity=".65"/>
+  <path d="M25 39h16m-8-8v16m-6-13 12 10m0-10-12 10" stroke="#C9FFF4" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="63" y="31" fill="#75E2D4" font-size="9" font-weight="700" letter-spacing="1.5">01 / MODEL</text><text x="63" y="52" fill="#F2F7FF" font-size="14" font-weight="700">Artificial intelligence</text><text x="63" y="66" fill="#90A8BD" font-size="9">Inference · intelligent systems</text>
+ </g>
+ <g transform="translate(1190 112)">
+  <path d="M0 10 13 0H169L182 10V67L169 77H13L0 67Z" fill="url(#glass)" stroke="#7D9FFF" stroke-opacity=".62"/>
+  <rect x="14" y="22" width="34" height="34" rx="9" fill="#23395E" stroke="#8DABFF" stroke-opacity=".7"/>
+  <path d="M21 48 28 40 34 44 42 31M21 30h21" fill="none" stroke="#D1E0FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="61" y="31" fill="#9BB5FF" font-size="9" font-weight="700" letter-spacing="1.4">02 / ANALYSE</text><text x="61" y="52" fill="#F2F7FF" font-size="14" font-weight="700">Data science</text><text x="61" y="66" fill="#90A2C1" font-size="9">Signals · evidence · insight</text>
+ </g>
+ <g transform="translate(720 385)">
+  <path d="M0 10 13 0H190L203 10V67L190 77H13L0 67Z" fill="url(#glass)" stroke="#7D9FFF" stroke-opacity=".58"/>
+  <rect x="16" y="22" width="34" height="34" rx="9" fill="#23395E" stroke="#8DABFF" stroke-opacity=".7"/>
+  <path d="m27 30-7 9 7 9m12-18 7 9-7 9m-3-21-5 24" fill="none" stroke="#D1E0FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="63" y="31" fill="#9BB5FF" font-size="9" font-weight="700" letter-spacing="1.5">03 / ENGINEER</text><text x="63" y="52" fill="#F2F7FF" font-size="14" font-weight="700">Software engineering</text><text x="63" y="66" fill="#90A2C1" font-size="9">Code · architecture · craft</text>
+ </g>
+ <g transform="translate(1190 385)">
+  <path d="M0 10 13 0H169L182 10V67L169 77H13L0 67Z" fill="url(#glass)" stroke="#AE9EFF" stroke-opacity=".6"/>
+  <rect x="14" y="22" width="34" height="34" rx="9" fill="#3A315D" stroke="#B3A6FF" stroke-opacity=".68"/>
+  <path d="M31 27v12l8 5m-8 7a13 13 0 1 0 0-26" fill="none" stroke="#E5DEFF" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="61" y="31" fill="#BCAFFF" font-size="9" font-weight="700" letter-spacing="1.4">04 / ORCHESTRATE</text><text x="61" y="52" fill="#F2F7FF" font-size="14" font-weight="700">Automation</text><text x="61" y="66" fill="#A69FC4" font-size="9">Workflows · integration · flow</text>
+ </g>
 </g>
-<g font-family="monospace" font-size="9">
-  <text x="730" y="484" fill="#8DFF37" letter-spacing="1.2">SYS.STATUS <tspan fill="#E8FFF0">OPERATIONAL</tspan></text>
-  <text x="953" y="484" fill="#72958A" letter-spacing="1.2">NODE <tspan fill="#D0E9DA">AG-001</tspan></text>
-  <text x="1150" y="484" fill="#72958A" letter-spacing="1.2">MODE <tspan fill="#FF8BE6">BUILD</tspan></text>
-  <path d="M730 493H1367" stroke="#355348"/>
-  <text x="730" y="508" fill="#7B9889">THINK / CODE / TEST / REBUILD</text>
-  <text x="1368" y="508" fill="#8DFF37" text-anchor="end">ACCESS GRANTED <tspan fill="#D6FFE0">▮</tspan></text>
+
+<!-- Three-dimensional stacked compute architecture -->
+<g filter="url(#shadow)">
+ <!-- lower chassis -->
+ <path d="M1062 144 1200 220 1200 371 1062 450 924 371 924 220Z" fill="#091321" stroke="#7098D5" stroke-opacity=".62" stroke-width="1.5"/>
+ <path d="M1062 172 1177 235 1177 350 1062 416 947 350 947 235Z" fill="#152B49" stroke="#7397CF" stroke-opacity=".6"/>
+ <path d="M924 371 1062 450 1200 371V392L1062 472 924 392Z" fill="#0B1729" stroke="#5E8BC4" stroke-opacity=".62"/>
+ <path d="M924 392 1062 472 1200 392" fill="none" stroke="#62DDCF" stroke-opacity=".52" stroke-width="1.4"/>
+ <!-- main top plane and body faces -->
+ <path d="M1062 105 1228 198 1062 291 896 198Z" fill="url(#top)" stroke="#B1D0F5" stroke-opacity=".72" stroke-width="1.5"/>
+ <path d="M896 198 1062 291 1062 450 896 356Z" fill="url(#left)" stroke="#7EA7E5" stroke-opacity=".58"/>
+ <path d="M1228 198 1062 291 1062 450 1228 356Z" fill="url(#right)" stroke="#86A8F6" stroke-opacity=".58"/>
+ <path d="M1062 105 1228 198 1062 291 896 198Z" fill="url(#micro)" opacity=".8"/>
+ <!-- surface circuit traces -->
+ <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M935 198 992 166 1062 205 1133 166 1189 198M964 216 1020 248 1062 224 1104 248 1160 216M1062 126V166M911 198h36m230 0h36" stroke="#9DEBE2" stroke-opacity=".54" stroke-width="1.4"/>
+  <path d="M992 166 992 147h-20m161 20v-19h20M1020 248v23h-20m104-23v23h20" stroke="#B3D4FF" stroke-opacity=".4" stroke-width="1.2"/>
+  <path d="M896 198 1062 291 1228 198" stroke="#D7E9FF" stroke-opacity=".48" stroke-width="1.1"/>
+ </g>
+ <g fill="#C3FFF6"><circle cx="935" cy="198" r="3"/><circle cx="1189" cy="198" r="3"/><circle cx="1062" cy="126" r="3"/></g>
+ <!-- central inset -->
+ <path d="M1062 169 1148 216 1062 264 976 216Z" fill="#101E33" stroke="#83C8D2" stroke-opacity=".8"/>
+ <path d="M1062 186 1117 216 1062 247 1007 216Z" fill="#203D61" stroke="#8BE1D8" stroke-opacity=".72"/>
+ <text x="1062" y="226" fill="#F7FCFF" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="29" font-weight="800" letter-spacing="-1.8">AG</text>
+ <text x="1062" y="309" fill="#A7EFE4" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="8" font-weight="700" letter-spacing="2">ENGINEERING CORE</text>
+ <path d="M977 333 1062 381 1147 333M977 352 1062 400 1147 352" fill="none" stroke="#91B9E9" stroke-opacity=".28"/>
+ <!-- front I/O -->
+ <g fill="#5DE0D1"><rect x="954" y="337" width="6" height="18" rx="2"/><rect x="968" y="345" width="6" height="18" rx="2"/><rect x="982" y="353" width="6" height="18" rx="2"/></g>
+ <g fill="#88A7FF"><rect x="1137" y="338" width="6" height="18" rx="2"/><rect x="1151" y="330" width="6" height="18" rx="2"/><rect x="1165" y="322" width="6" height="18" rx="2"/></g>
 </g>
-<rect x="704" y="90" width="686" height="3" fill="#8DFF37" opacity=".0"><animate attributeName="y" values="90;500;90" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.32;0" dur="7s" repeatCount="indefinite"/></rect>
-<rect width="1440" height="560" rx="18" fill="none" stroke="#5DFF70" stroke-opacity=".24"/>
+
+<g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.5">
+ <text x="1062" y="57" fill="#7F96B8" text-anchor="middle">SYSTEM ARCHITECTURE / 001</text>
+ <text x="720" y="526" fill="#7186A5">FOUR DISCIPLINES / ONE LEARNING JOURNEY</text>
+ <text x="1380" y="526" fill="#8298B7" text-anchor="end">LEARN  ·  BUILD  ·  ITERATE</text>
+</g>
+<rect x="1" y="1" width="1438" height="558" rx="18" fill="none" stroke="#A9BFE0" stroke-opacity=".17"/>
 </svg>
